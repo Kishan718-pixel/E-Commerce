@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form action="" class="form-container" id="signIn">
+    <h1 class="account">Create new Account</h1>
+    <br>
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" required placeholder="Enter Your Name">
+    <br><br>
+    <label for="number">Number:</label>
+    <input type="tel" id="number" required placeholder="Enter Number" min="0" maxlength="10">
+    <br><br>
+    <label for="email">Email:</label>
+    <input type="email" id="email" required placeholder="example@gmail.com">
+    <br><br>
+    <label for="date">Date of birth</label>
+    <input type="date" id="date" required>
+    <br><br>
+    <label for="password">Password:</label>
+    <input type="password" id="password" required placeholder="Enter Password">
+    <br><br>
+    <button type="submit" class="btn">Sign Up</button>
+    <br>
+    <p id="message"></p>
+    <p class="already">Already Have Account?</p>
+    <a href="login.html" class="sign">Login!</a>
+    
+  </form>
+  <script src="script.js"></script>
+</body>
+</html>
